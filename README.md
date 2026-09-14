@@ -26,9 +26,3 @@ into products that actually get used — from ML pipelines to real-time apps.
 
 #### 🎯 Currently open to
 **Data Engineering** and **Full-Stack** roles in Canada — Open Work Permit holder.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NikhilHolagunda&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
-</p>
